@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix MapCraft Open",
+  "description": "Create custom, high-fidelity maps using 100% open-source technology with zero API dependencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
